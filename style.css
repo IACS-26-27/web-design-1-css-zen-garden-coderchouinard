@@ -3,7 +3,7 @@
  * Design name: Floating the Boat
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [ChatGpt helped generate images, Chatgpt helped make water seemless between boat and Ocean,, Google fonts Playwrite New Zealand and Caveat , borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources: [ChatGpt helped generate images, Chatgpt helped make water seemless between boat and Ocean, Copilot helped fix the hover effect not go all the way down the text, Copilot helped check for finished product, Google fonts Playwrite New Zealand and Caveat , borrowed code, AI tool/date/help]
  **********************************/
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playwrite+NZ:wght@100..400&display=swap');
 
@@ -27,15 +27,16 @@ body::before {
 body {
   margin: 0;
   background-image: url("assets/images/Ocean.png");
-  color: #20242a;
+  color: var(--main-text-color);
   line-height: 1.6;
 }
 
 .page-wrapper header {
   position: absolute;
   top: 250px;
-  right: 25%;
+  right: 10%;
   font-family: "Playwrite NZ", cursive;
+  font-size: 25px;
 }
 
 .page-wrapper {
@@ -44,9 +45,16 @@ body {
   padding: 1rem;
   background: transparent;
   font-family: "Caveat", cursive;
-  font-size: 20px;
+  font-size: 30px;
 }
-
+.page-wrapper div {
+  background: border-box rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  padding-top: 0.5rem;
+  margin: auto;
+  max-width: 60rem;
+  border-radius: 5px;
+}
 h1,
 h2,
 h3,
@@ -54,30 +62,53 @@ h4 {
   line-height: 1.2;
 }
 
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make the hover go all the way across the text." */
 a {
-  color: #174c82;
-}
-
-a:focus-visible {
-  outline: 3px solid #b54708;
-  outline-offset: 3px;
-}
-
-a {
-  color: inherit;
-  font: inherit;
-  text-decoration: none;
-  box-shadow: inset 0 0 0 0 #ECE8DD;
+  color: #B16223;
+  font: underline;
+  text-decoration-line: #B16223;
+  background-image: linear-gradient(#01B7F3, #01B7F3);
+  background-size: 0% 100%;
+  background-repeat: no-repeat;
   padding: 0 .25rem;
   margin: 0 -.25rem;
-  transition: color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  transition: color 0.3s ease-in-out, background-size 0.3s ease-in-out;
 }
 
-a:hover {
-  color: #000000;
-  box-shadow: inset 200px 0 0 0 #a52a2a;
+a:hover,
+a:focus-visible {
+  color: #ffffffe1;
+  background-size: 100% 100%;
 }
 
-.root {}
+:root {
+  --main-text-color: #ffffffe1;
+}
 
-/* Design the layout and all three sidebar menus yourself. */
+h3 {
+  color: #B16223
+}
+
+aside .wrapper {
+  display: flex;
+  flex-direction: row;
+  background: transparent;
+  right: 30px;
+  top: 50px;
+  margin: auto;
+}
+
+.sidebar div {
+  background: transparent;
+}
+
+aside ul {
+  list-style: none;
+  padding: none;
+}
+
+.design-selection a {
+  color: rgb(238, 255, 7);
+  text-decoration-line: rgb(238, 255, 7);
+}
