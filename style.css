@@ -2,7 +2,7 @@
  * Design by: CoderChouinard
  * Design name: Floating the Boat
  * Portfolio: [your published portfolio URL, when ready]
- * License: [choose a license]
+ * License: All Rights Reserved
  * Acknowledgments/Sources: [ChatGpt helped generate images, Chatgpt helped make water seemless between boat and Ocean, Copilot helped fix the hover effect not go all the way down the text, Copilot helped check for finished product, Google fonts Playwrite New Zealand and Caveat , borrowed code, AI tool/date/help]
  **********************************/
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playwrite+NZ:wght@100..400&display=swap');
@@ -37,6 +37,7 @@ body {
   right: 10%;
   font-family: "Playwrite NZ", cursive;
   font-size: 25px;
+  color: #F74B2C;
 }
 
 .page-wrapper {
@@ -47,6 +48,7 @@ body {
   font-family: "Caveat", cursive;
   font-size: 30px;
 }
+
 .page-wrapper div {
   background: border-box rgba(0, 0, 0, 0.5);
   padding: 1rem;
@@ -55,6 +57,7 @@ body {
   max-width: 60rem;
   border-radius: 5px;
 }
+
 h1,
 h2,
 h3,
@@ -87,7 +90,7 @@ a:focus-visible {
 }
 
 h3 {
-  color: #B16223
+  color: #F74B2C;
 }
 
 aside .wrapper {
@@ -111,4 +114,21 @@ aside ul {
 .design-selection a {
   color: rgb(238, 255, 7);
   text-decoration-line: rgb(238, 255, 7);
+  white-space: nowrap;
+}
+
+.design-archives a {
+  color: rgb(255, 7, 201);
+  text-decoration-line: rgb(255, 7, 201);
+  white-space: nowrap;
+}
+
+.zen-resources a {
+  color: rgb(7, 255, 7);
+  text-decoration-line: rgb(7, 255, 7);
+  white-space: nowrap;
+}
+
+.wrapper h3 {
+  color: #F74B2C;
 }
