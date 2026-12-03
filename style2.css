@@ -1,15 +1,72 @@
 /**********************************
- * Design by: [your GitHub username]
- * Design name: [your design name]
+ * Design by: CoderChouinard
+ * Design name: Is That in Reverse?
  * Portfolio: [your published portfolio URL, when ready]
- * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * License: All Rights Reserved
+ * Acknowledgments/Sources: [images, Google Fonts Black Ops One, Bodoni Moda, and UnifrakturCook, borrowed code; Copilot SDK in VS Code explained how to right-align headings without text wrapping around them.]
  **********************************/
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=UnifrakturCook:wght@700&display=swap');
+
 /* Starter CSS: replace these choices with your own design. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #e7efe7; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
-h1, h2, h3, h4 { line-height: 1.2; }
-a { color: #174c82; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #181018;
+  color: #DFDBD5;
+  line-height: 3.2;
+}
+
+.page-wrapper header {
+  Font-family: "Black Ops One", cursive;
+
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+  background: #000000;
+  font-family: "Bodoni Moda", sans-serif;
+  float: right;
+}
+
+.page-wrapper h3 {
+  font-family: "UnifrakturCook", cursive;
+
+}
+
+h1,
+h2,
+h3 {
+  text-align: right;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 2.4;
+}
+
+a {
+  color: #E8B37D;
+  font: none;
+  text-decoration: none;
+  transition: color 0.3, background-size 0.3s ease-in-out;
+}
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+.sidebar {
+  display: grid;
+  grid-area: sidebar;
+top: 0%;
+}
 /* Design the layout and all three sidebar menus yourself. */
