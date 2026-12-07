@@ -3,7 +3,7 @@
  * Design name: Floating the Boat
  * Portfolio: [your published portfolio URL, when ready]
  * License: All Rights Reserved
- * Acknowledgments/Sources: [ChatGpt helped generate images, Chatgpt helped make water seemless between boat and Ocean, Copilot helped fix the hover effect not go all the way down the text, Copilot helped check for finished product, Google fonts Playwrite New Zealand and Caveat , borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources: [ChatGpt helped generate images, Chatgpt helped make water seemless between boat and Ocean, Copilot helped fix the hover effect not go all the way down the text, Copilot helped check for finished product, Google Fonts Playwrite New Zealand and Caveat; Copilot SDK in VS Code stacked the sidebar menus vertically on phone-width screens and corrected the small-screen sidebar positioning rule.]
  **********************************/
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playwrite+NZ:wght@100..400&display=swap');
 
@@ -132,3 +132,20 @@ aside ul {
 .wrapper h3 {
   color: #F74B2C;
 }
+
+@media (max-width: 1268px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt summary: Stack the sidebar menus vertically on phone screens. */
+@media (max-width: 881px) {
+  aside .wrapper {
+    flex-direction: column;
+  }
+}
+/* AI-generated code ends here */
