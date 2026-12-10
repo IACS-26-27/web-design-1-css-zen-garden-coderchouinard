@@ -7,7 +7,7 @@
  **********************************/
 
 /* Starter CSS: replace these choices with your own design. */
-@import url('https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Racing+Sans+One&display=swap');
 
 * {
   box-sizing: border-box;
@@ -56,8 +56,9 @@ body {
   font-size: 25px;
   color: #ff9838;
   text-shadow: 2px 2px 4px #000000;
-  size: 32px;
+  font-size: 32px;
 }
+
 /* AI-generated code starts here — tool: Copilot SDK in VS Code. */
 
 .page-wrapper h2,
@@ -66,14 +67,20 @@ body {
   font-size: 28px;
   text-shadow: 2px 2px 4px #000000;
   color: #ff9838;
+  margin-inline: auto;
+  text-align: center;
 }
+
 .page-wrapper {
   margin-top: 600px;
-color: #ffdeb4;
-  font-family: Roboto, sans-serif;
-  font-size: 18px;
+  color: #ffbf83;
+  font-family: Bungee, sans-serif;
+  font-size: 17px;
   isolation: isolate;
   font-weight: 2000;
+  text-shadow: 2px 2px 4px #000000;
+  max-width: 750px;
+  float: left;
 }
 
 .page-wrapper::before {
@@ -107,5 +114,43 @@ color: #ffdeb4;
 }
 
 /* AI-generated code ends here */
+.sidebar {
+  position: fixed;
+  top: 3px;
+  right: 10px;
+  background-color: rgba(52, 47, 43, 0.9);
+  padding: 13px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 3px;
+  font-size: 16px;
+  max-height: 100vh;
+  overflow-y: auto;
+}
 
+@media (max-width: 1347px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+    max-width: 500px;
+  }
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  color: #FA5700;
+  font: none;
+  text-decoration: underline;
+}
+
+@media (max-width: 1054px) {
+  .sidebar {
+   Background-color: transparent;
+  }
+}
 /* Design the layout and all three sidebar menus yourself. */
